@@ -1,0 +1,18 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "fetch_and_summarize",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Fetch the latest 5 BigQuery release notes and generate a summary report identifying their business impact for data analysts."}]
+      }
+    },
+    {
+      "eval_case_id": "cost_and_performance_focus",
+      "prompt": {
+        "role": "user",
+        "parts": [{"text": "Summarize the latest BigQuery release notes focusing particularly on cost and performance optimizations for data analysts."}]
+      }
+    }
+  ]
+}
